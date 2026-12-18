@@ -3,6 +3,18 @@
 A small full-stack app: **FastAPI** backend, **SQLite** storage, **Pydantic**
 validation, a **Streamlit** UI and **pytest** tests.
 
+Run the commands below from the project root (the directory containing
+`requirements.txt`). After cloning the GitHub repository, enter its project
+folder first:
+
+```powershell
+git clone https://github.com/thesaifullah/Ticket_Booking_System.git
+Set-Location Ticket_Booking_System\ticket-tracker
+```
+
+For the submitted ZIP, extract it and run the commands from the extracted
+directory; it already contains the project files at its root.
+
 ## Project layout
 
 ```
